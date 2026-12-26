@@ -8,14 +8,29 @@
 
 <p align="center">Atualmente, venho focando em meus estudos e desenvolvendo projetos práticos para evoluir minhas habilidades. Sempre pronta para aprender algo novo, encarar desafios em código e em busca da minha primeira oportunidade na área. Fique à vontade para explorar meus projetos por aqui!</p>
 
+<h1 align="center">🛠️ Tecnologias </h1>
 
-<h3 align="center" size="20">⚙️Linguagens</h3>
-
----
+<h3 align="center">⚙️Linguagens</h3>
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML logo" />
   <img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS logo" />
   <img src="https://skillicons.dev/icons?i=js" height="50" alt="JavaScript logo" />
   </div>
+<br>
+
+  <h3 align="center">🧰Ferramentas</h3>
+
+  <div align="center">
+  <img src="https://skillicons.dev/icons?i=figma" height="50" alt="Figma logo" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="50" alt="VSCode logo" />
+  </div>
+
+---
+
+  <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaveRay/SaveRay/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaveRay/SaveRay/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/SaveRay/SaveRay/output/pacman-contribution-graph.svg">
+</picture>
 
