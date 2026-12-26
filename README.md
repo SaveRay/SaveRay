@@ -6,7 +6,7 @@
 
 <p align="center">Olá, meu nome é <strong>Rayssa</strong>! Sou estudante de <strong>Informática para Internet</strong> no <strong>Senac de Americana</strong> e estou trilhando meu caminho como futura <strong>desenvolvedora Full-Stack💻</strong>. Sou movida a café, código e muita curiosidade. Sempre pronta para aprender algo novo e encarar desafios em código.</p>
 
-<p align="center">Atualmente, venho focando em meus estudos e desenvolvendo projetos práticos para evoluir minhas habilidades. Sempre pronta para aprender algo novo, encarar desafios em código e em busca da minha primeira oportunidade na área. Fique à vontade para explorar meus projetos por aqui!</p>
+<p align="center">Atualmente, venho focando em meus estudos e desenvolvendo projetos práticos para evoluir minhas habilidades em busca da minha primeira oportunidade na área. Fique à vontade para explorar meus projetos por aqui!</p>
 
 <h1 align="center">🛠️ Tecnologias </h1>
 
