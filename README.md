@@ -1,16 +1,21 @@
-## Hi there 👋
+## <h1 align="center">[![Typing SVG](https://readme-typing-svg.demolab.com?font=Aldrich&duration=5007&pause=1000&color=AC1D1D&width=490&lines=Seja+Bem-Vindo%28a%29+%C3%A0+Matrix...+%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%91%E2%96%91+80%25)](https://git.io/typing-svg)</h1>
 
-<!--
-**SaveRay/SaveRay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="center" width="1200" height="500" alt="image" src="https://github.com/user-attachments/assets/ebf01d4c-fd77-4434-b21c-a369fbc95320"/>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">Olá, meu nome é <strong>Rayssa</strong>! Sou estudante de <strong>Informática para Internet</strong> no <strong>Senac de Americana</strong> e estou trilhando meu caminho como futura <strong>desenvolvedora Full-Stack💻</strong>. Sou movida a café, código e muita curiosidade. Sempre pronta para aprender algo novo e encarar desafios em código.</p>
+
+<p align="center">Atualmente, venho focando em meus estudos e desenvolvendo projetos práticos para evoluir minhas habilidades. Sempre pronta para aprender algo novo, encarar desafios em código e em busca da minha primeira oportunidade na área. Fique à vontade para explorar meus projetos por aqui!</p>
+
+
+<h3 align="center" size="20">⚙️Linguagens</h3>
+
+---
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html" height="50" alt="HTML logo" />
+  <img src="https://skillicons.dev/icons?i=css" height="50" alt="CSS logo" />
+  <img src="https://skillicons.dev/icons?i=js" height="50" alt="JavaScript logo" />
+  </div>
+
